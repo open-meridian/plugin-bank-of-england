@@ -69,7 +69,7 @@ BOE_TERMS = (
 )
 #: The clause each restricted dataset records for its deployment admin.
 NOT_KEPT_CLAUSE = (
-    " Its licence default is served, not kept (ruling 132): the plugin pulls it only when "
+    " Its licence default is served, not kept: the plugin pulls it only when "
     "wanted and keeps none of its answers; whether the lake keeps its rows is the deployment "
     "admin's licence to set."
 )
