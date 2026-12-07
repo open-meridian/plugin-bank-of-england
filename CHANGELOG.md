@@ -2,6 +2,8 @@
 
 ## 0.1.1
 
+SDK 0.38.0, contract 31: runs on a core of contract 31, which refuses older plugins.
+
 No third party's licensed data in a public repository's sample recordings.
 
 - **Sample data:** the recorded exchange rates (all 27 series, excluded
