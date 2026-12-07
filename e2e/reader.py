@@ -81,7 +81,7 @@ class Reader(reporting.Role):
         one = lambda name: query.get(name, [""])[0]  # noqa: E731
         asked = {"subjects": [meridian.SubjectRef(entity_id=s) for s in query.get("subject", [])]}
         if query.get("dataset"):
-            asked["sources"] = SourceChoice(named=list(query["dataset"]))  # a list, never a str
+            asked["sources"] = SourceChoice(named_datasets=list(query["dataset"]))  # a list, never a str
         if one("kind"):
             asked["kinds"] = [one("kind")]
         if one("date"):
@@ -99,7 +99,7 @@ class Reader(reporting.Role):
     async def rates(self, query):
         asked = {"subjects": [meridian.SubjectRef(entity_id=s) for s in query.get("subject", [])]}
         if query.get("dataset"):
-            asked["sources"] = SourceChoice(named=list(query["dataset"]))  # a list, never a str
+            asked["sources"] = SourceChoice(named_datasets=list(query["dataset"]))  # a list, never a str
         if query.get("date"):
             asked["business_date"] = query["date"][0]
         answer = await self.list_rates(**asked)
